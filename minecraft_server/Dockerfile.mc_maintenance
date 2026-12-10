@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Copyright Roman Glos 2026
 # Maintenance image for the Minecraft Docker Pack
